@@ -1,0 +1,16 @@
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.csproj.AssemblyReference.cache
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.Dashboard.resources
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.Expanse.resources
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.LoginForm.resources
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.Main.resources
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.Properties.Resources.resources
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.Student.resources
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.Teacher.resources
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.csproj.GenerateResource.cache
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\bin\Debug\schoolManagmentSystem.exe.config
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\bin\Debug\schoolManagmentSystem.exe
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\bin\Debug\schoolManagmentSystem.pdb
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.exe
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.pdb
+C:\Users\Ameer Hamza\source\repos\schoolManagmentSystem\schoolManagmentSystem\obj\Debug\schoolManagmentSystem.Fees.resources
